@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wellbeing Hub - Events">
+  <title>Events | Wellbeing Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="content-page">
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="navbar-logo"><span><img src="communityfitnessclub.png" height="65" alt="Wellbeing Hub"> Wellbeing Hub</span></a>
+    <div class="nav-links"><a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="services.html">Services</a>
+<a href="events.html" class="active">Events</a>
+<a href="booking.html">Book Now</a>
+<a href="news.html">News</a>
+<a href="contact.html">Contact</a>
+</div>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+      <span class="theme-toggle__icon" aria-hidden="true">◐</span>
+      <span class="theme-toggle__label">Dark</span>
+    </button>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu"><img src="communityfitnessclub.png" alt="Menu" style="width:24px;height:24px;"></button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu"><a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="services.html">Services</a>
+<a href="events.html" class="active">Events</a>
+<a href="booking.html">Book Now</a>
+<a href="news.html">News</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+<main>
+<section class="section-header gradient-primary">
+  <div class="container">
+    <h1 class="fade-in">Events & Activities</h1>
+    <p>Discover workshops, classes, and community events happening near you.</p>
+  </div>
+</section>
+<section class="py-12 events-section">
+  <div class="container">
+    <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:40px"><button class="filter-btn active" onclick="filterEvents('All')">All</button><button class="filter-btn" onclick="filterEvents('Fitness')">Fitness</button><button class="filter-btn" onclick="filterEvents('Mental Health')">Mental Health</button><button class="filter-btn" onclick="filterEvents('Family')">Family</button><button class="filter-btn" onclick="filterEvents('Social')">Social</button><button class="filter-btn" onclick="filterEvents('Nutrition')">Nutrition</button></div>
+    <div class="grid grid-3" id="events-grid"><article class="card fade-in" data-category="Fitness" style="display:flex;flex-direction:column">
+  <img src="yoga.jpg" alt="Morning Yoga Flow" style="width:100%;height:180px;object-fit:cover;border-radius:var(--radius);margin-bottom:12px">
+  <h3 style="font-weight:700;font-size:1.125rem;margin-bottom:8px">Morning Yoga Flow</h3>
+  <p class="text-sm text-muted" style="flex:1;margin-bottom:16px">Start your weekend with a gentle yoga session for all levels.</p>
+  <div style="margin-bottom:16px">
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg> Sun, 22 Mar</div>
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 09:00 - 10:00</div>
+    <div class="event-meta" style="display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Main Hall</div>
+  </div>
+  <a href="booking.html" class="btn btn-primary btn-sm btn-block">Book Now</a>
+</article>
+<article class="card fade-in" data-category="Mental Health" style="display:flex;flex-direction:column">
+  <img src="Anxiety-Depression-Support-Group.jpg" alt="Anxiety Support Group" style="width:100%;height:180px;object-fit:cover;border-radius:var(--radius);margin-bottom:12px">
+  <h3 style="font-weight:700;font-size:1.125rem;margin-bottom:8px">Anxiety Support Group</h3>
+  <p class="text-sm text-muted" style="flex:1;margin-bottom:16px">A safe, facilitated group session for managing anxiety.</p>
+  <div style="margin-bottom:16px">
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg> Tue, 24 Mar</div>
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 14:00 - 15:30</div>
+    <div class="event-meta" style="display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Room 2</div>
+  </div>
+  <a href="booking.html" class="btn btn-primary btn-sm btn-block">Book Now</a>
+</article>
+<article class="card fade-in" data-category="Family" style="display:flex;flex-direction:column">
+  <img src="baby.jpg" alt="Baby & Toddler Playgroup" style="width:100%;height:180px;object-fit:cover;border-radius:var(--radius);margin-bottom:12px">
+
+  <h3 style="font-weight:700;font-size:1.125rem;margin-bottom:8px">Baby & Toddler Playgroup</h3>
+  <p class="text-sm text-muted" style="flex:1;margin-bottom:16px">Fun activities for under-5s and their parents/carers.</p>
+  <div style="margin-bottom:16px">
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg> Wed, 25 Mar</div>
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 10:00 - 11:30</div>
+    <div class="event-meta" style="display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Family Room</div>
+  </div>
+  <a href="booking.html" class="btn btn-primary btn-sm btn-block">Book Now</a>
+</article>
+<article class="card fade-in" data-category="Social" style="display:flex;flex-direction:column">
+  <img src="community_tea.jpg" alt="Community Tea & Chat" style="width:100%;height:180px;object-fit:cover;border-radius:var(--radius);margin-bottom:12px">
+  <h3 style="font-weight:700;font-size:1.125rem;margin-bottom:8px">Community Tea & Chat</h3>
+  <p class="text-sm text-muted" style="flex:1;margin-bottom:16px">Enjoy a cuppa and meet new people in a relaxed setting.</p>
+  <div style="margin-bottom:16px">
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg> Thu, 26 Mar</div>
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 13:00 - 15:00</div>
+    <div class="event-meta" style="display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Café Area</div>
+  </div>
+  <a href="booking.html" class="btn btn-primary btn-sm btn-block">Book Now</a>
+</article>
+<article class="card fade-in" data-category="Nutrition" style="display:flex;flex-direction:column">
+  <img src="cooking.jpg" alt="Cooking on a Budget" style="width:100%;height:180px;object-fit:cover;border-radius:var(--radius);margin-bottom:12px">
+
+  <h3 style="font-weight:700;font-size:1.125rem;margin-bottom:8px">Cooking on a Budget</h3>
+  <p class="text-sm text-muted" style="flex:1;margin-bottom:16px">Learn to prepare delicious, healthy meals without breaking the bank.</p>
+  <div style="margin-bottom:16px">
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg> Fri, 27 Mar</div>
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 18:00 - 19:30</div>
+    <div class="event-meta" style="display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Kitchen</div>
+  </div>
+  <a href="booking.html" class="btn btn-primary btn-sm btn-block">Book Now</a>
+</article>
+<article class="card fade-in" data-category="Fitness" style="display:flex;flex-direction:column">
+  <img src="chair.png" alt="Chair Exercises" style="width:100%;height:180px;object-fit:cover;border-radius:var(--radius);margin-bottom:12px">
+
+  <h3 style="font-weight:700;font-size:1.125rem;margin-bottom:8px">Chair Exercises</h3>
+  <p class="text-sm text-muted" style="flex:1;margin-bottom:16px">Gentle seated exercises perfect for older adults or those with limited mobility.</p>
+  <div style="margin-bottom:16px">
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg> Sat, 28 Mar</div>
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 11:00 - 12:00</div>
+    <div class="event-meta" style="display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Main Hall</div>
+  </div>
+  <a href="booking.html" class="btn btn-primary btn-sm btn-block">Book Now</a>
+</article>
+<article class="card fade-in" data-category="Mental Health" style="display:flex;flex-direction:column">
+  <img src="mindful.jpg" alt="Mindfulness Workshop" style="width:100%;height:180px;object-fit:cover;border-radius:var(--radius);margin-bottom:12px">
+
+  <h3 style="font-weight:700;font-size:1.125rem;margin-bottom:8px">Mindfulness Workshop</h3>
+  <p class="text-sm text-muted" style="flex:1;margin-bottom:16px">Practical mindfulness techniques for everyday calm.</p>
+  <div style="margin-bottom:16px">
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg> Sun, 29 Mar</div>
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 10:00 - 11:30</div>
+    <div class="event-meta" style="display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Room 3</div>
+  </div>
+  <a href="booking.html" class="btn btn-primary btn-sm btn-block">Book Now</a>
+</article>
+<article class="card fade-in" data-category="Family" style="display:flex;flex-direction:column">
+  <img src="family.webp" alt="Family Board Game Night" style="width:100%;height:180px;object-fit:cover;border-radius:var(--radius);margin-bottom:12px">
+
+  <h3 style="font-weight:700;font-size:1.125rem;margin-bottom:8px">Family Board Game Night</h3>
+  <p class="text-sm text-muted" style="flex:1;margin-bottom:16px">Bring the whole family for a fun evening of board games.</p>
+  <div style="margin-bottom:16px">
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg> Mon, 30 Mar</div>
+    <div class="event-meta" style="margin-bottom:4px;display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 17:00 - 19:00</div>
+    <div class="event-meta" style="display:flex;align-items:center;gap:6px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Main Hall</div>
+  </div>
+  <a href="booking.html" class="btn btn-primary btn-sm btn-block">Book Now</a>
+</article>
+</div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img src="communityfitnessclub.png" height="24" alt="Wellbeing Hub"><span>Wellbeing Hub</span></div>
+        <p class="text-sm" style="opacity:0.75">Supporting our community's health, happiness, and connection since 2024.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="booking.html">Book Now</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:4px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> 123 Community Lane, Coventry CV1 2AB</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:4px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 024 7612 3456</li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:4px"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> communityfitnessclub.org</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2024 Wellbeing Hub. All rights reserved.</div>
+  </div>
+</footer>
+<script src="main.js"></script>
+<script>
+function filterEvents(cat) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b.textContent === cat));
+  document.querySelectorAll('#events-grid .card').forEach(c => {
+    c.style.display = (cat === 'All' || c.dataset.category === cat) ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>
